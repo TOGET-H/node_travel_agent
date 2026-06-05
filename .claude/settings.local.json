@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(mkdir -p E:/JAVA/Node/node_travel_agent/server)",
+      "Bash(npm init *)",
+      "Bash(npm start *)",
+      "Bash(node src/index.js)",
+      "Bash(node -e ' *)",
+      "Bash(curl -s -X POST http://localhost:3300/api/plan -H \"Content-Type: application/json\" -d \"{\\\\\"destination\\\\\":\\\\\"杭州\\\\\",\\\\\"budget\\\\\":\\\\\"1k-3k\\\\\",\\\\\"days\\\\\":\\\\\"1-3\\\\\"}\")",
+      "Bash(curl -s http://localhost:3300/api/heartbeat)",
+      "Bash(kill %1)"
+    ]
+  }
+}
